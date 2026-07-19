@@ -400,7 +400,7 @@ main, section, p, h1, h2, h3, h4, h5 {
 
 .projects-grid{
   display: grid;
-  grid-template-columns: 1fr; /* one project per row */
+  grid-template-columns: repeat(3, 1fr); /* 3 projects per row on laptop */
   gap: 20px;
 }
 
@@ -528,6 +528,9 @@ main, section, p, h1, h2, h3, h4, h5 {
   }
   .portfolio-anim{
     height:120px;
+  }
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 projects per row on tablet */
   }
 }
 
@@ -688,6 +691,9 @@ main, section, p, h1, h2, h3, h4, h5 {
   .project-thumb{ height:120px; }
   .projects-section{ padding:28px 12px; }
   .site-footer { padding: 1rem 12px; }
+  .projects-grid {
+    grid-template-columns: 1fr; /* 1 project per row on mobile */
+  }
 }
 
 
