@@ -222,6 +222,24 @@ main, section, p, h1, h2, h3, h4, h5 {
   font-size: 2.2rem;
   margin: 0 0 0.25rem;
 }
+
+.download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #2563eb; /* Primary button blue */
+  color: #ffffff; /* White text color */
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none; /* Removes the underline */
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+/* Subtle hover state effect */
+.download-btn:hover {
+  background-color: #1d4ed8; 
+}
 @keyframes floatIn {
   from {
     opacity: 0;
@@ -315,6 +333,19 @@ main, section, p, h1, h2, h3, h4, h5 {
   width: 10px;
   background-color: #c9d1d9;
   animation: blink 0.8s infinite;
+}
+
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 @keyframes blink {
